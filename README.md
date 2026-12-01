@@ -1,3 +1,16 @@
+# btc-race-24h-20261201-1800
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/hoddlr/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/hoddlr/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+Dip Rider v2 — a one-trip cbBTC dip bot for make.fun's "Race a BTC trading bot live for 24 hours" bounty. It buys the first −0.8% dip from the 30-bar peak with 100% of cash and sells the full position at +2% take profit, then stops.
+## Run it
+```sh
+node main.ts
+```
+<sub>Entered on [make.fun](https://make.fun/?ref=z1v02fh5&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
+
+---
+
 # Dip Rider v2 — btc-race-24h-20261201-1800
 
 Bot trading BTC (cbBTC/USDC) untuk kompetisi make.fun
