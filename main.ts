@@ -39,6 +39,8 @@ let tripStarted = false; // true sejak buy pertama dikirim sampai akhir window
 let buyPending = false; // buy dikirim, menunggu kabar fill di batch berikut
 let entryPx = 0n; // harga fill beli
 let peakPx = 0n; // harga tertinggi sejak entry (fill, lalu close tertinggi)
+let buyAttempts = 0; // client_id unik per percobaan buy — id order yang ditolak tetap dihitung terpakai harness
+let sellAttempts = 0; // client_id unik per percobaan sell (alasan sama)
 
 await runBars({
   onBatch(state, batch) {
@@ -78,7 +80,7 @@ await runBars({
       const order: SellInput = {
         side: "sell",
         symbol: SYMBOL,
-        client_id: "dip-exit",
+        client_id: `dip-exit-${++sellAttempts}`,
         qty: held.qty,
         max_slippage_bps: MAX_SLIPPAGE_BPS,
       };
@@ -104,7 +106,7 @@ await runBars({
     const order: BuyInput = {
       side: "buy",
       symbol: SYMBOL,
-      client_id: "dip-entry-1",
+      client_id: `dip-entry-${++buyAttempts}`,
       notional_quote_units: state.cash,
       max_slippage_bps: MAX_SLIPPAGE_BPS,
     };
